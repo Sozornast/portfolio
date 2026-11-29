@@ -31,7 +31,8 @@ export interface FullWork {
 
 // Импортируем тексты из модулей
 import { noirText } from "./portfolio-prose";
-import { cosmogonyText, churchText, fanarionText, lubovitsaText } from "./portfolio-lore";
+import { cosmogonyText, churchText } from "./portfolio-lore-1";
+import { fanarionText, lubovitsaText } from "./portfolio-lore-2";
 import { skvernaText, sokrytoeText, doverieText } from "./portfolio-quests";
 import { aleksText, matiasText, npcCardsText } from "./portfolio-characters";
 import { potionsText, oneHandedSwordsText, twoHandedSwordsText, haircutsText } from "./portfolio-items";
